@@ -13,6 +13,9 @@ An LSPosed module for the HyperOS 4 China ROM.
 
 > **XReply is now part of XNotify.** Since 4.0, XNotify also gives Telegram, WhatsApp and every other notification Xiaomi's reply box and buttons. If you use XReply, uninstall it and use XNotify instead.
 
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Leekin2)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leekin)
+
 [Türkçe açıklama aşağıda](#türkçe)
 
 ## Why
